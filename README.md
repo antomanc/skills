@@ -27,6 +27,26 @@ Current sources:
 - [blader/humanizer](https://github.com/blader/humanizer) and
   [pbakaus/impeccable](https://github.com/pbakaus/impeccable).
 
+## How I use it
+
+Issues are the unit of work: every change goes through the issue tracker.
+
+| When | Skill |
+| --- | --- |
+| Once per repo | `/setup-matt-pocock-skills` (issue tracker and labels) |
+| A bug report or request arrives | `/triage` turns it into a ready issue |
+| The idea is vague | `/sharpen` rewrites the prompt, then `/grill-me` until the plan holds |
+| The plan holds | `/to-tickets` splits it into vertical slices |
+| Too big for one session | `/wayfinder` keeps a map of decisions as issues |
+| A ticket is ready | `/implement #N` (runs `tdd`, commits, runs `code-review`) |
+| The context fills up | `/handoff`, then a fresh session, instead of compacting |
+| A session went badly | `/retro` |
+| The same mistake comes back | `/correct` turns it into a check that fails |
+| Public text or UI | `/humanizer`, `/impeccable` |
+
+`diagnosing-bugs`, `research`, `pr`, `wizard`, `domain-modeling` and
+`writing-for-agents` fire on their own when the task fits.
+
 ## Published skills
 
 - [wellkept](skills/wellkept/README.md): turns the mistakes agents keep making in
