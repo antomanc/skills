@@ -1,0 +1,50 @@
+# Desired global skill set. No version pins: bootstrap always fetches latest.
+# Drop agents you do not use. Codex, OpenCode and Cursor read ~/.agents/skills
+# directly; Claude Code and Antigravity get symlinks.
+
+agents = [
+  "claude-code",
+  "codex",
+  "opencode",
+  "cursor",
+  "antigravity",
+]
+
+[[sources]]
+source = "mattpocock/skills"
+skills = [
+  "code-review",
+  "codebase-design",
+  "diagnosing-bugs",
+  "domain-modeling",
+  "grill-me",
+  "grilling",
+  "handoff",
+  "implement",
+  "improve-codebase-architecture",
+  "pr",
+  "prototype",
+  "research",
+  "retro",
+  "setup-matt-pocock-skills",
+  "tdd",
+  "to-tickets",
+  "triage",
+  "wayfinder",
+  "wizard",
+  "writing-for-agents",
+]
+
+[[sources]]
+source = "blader/humanizer"
+skills = ["humanizer"]
+
+[[sources]]
+source = "pbakaus/impeccable"
+skills = ["impeccable"]
+
+# Lauren "poteto" Tan's pstack (Cursor plugin); only skills that work
+# outside Cursor and spawn no subagents.
+[[sources]]
+source = "cursor/plugins"
+skills = ["correct", "sharpen"]
