@@ -44,7 +44,7 @@ source = "pbakaus/impeccable"
 skills = ["impeccable"]
 
 # Lauren "poteto" Tan's pstack (Cursor plugin); only skills that work
-# outside Cursor and spawn no subagents.
+# outside Cursor.
 [[sources]]
 source = "cursor/plugins"
 skills = ["correct", "sharpen"]
