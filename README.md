@@ -23,7 +23,7 @@ Current sources:
 - [mattpocock/skills](https://github.com/mattpocock/skills): grilling, triage,
   issue-driven implementation, TDD, code review.
 - [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) (pstack):
-  `correct` and `sharpen`.
+  `correct`, `reframe` and `sharpen`.
 - [blader/humanizer](https://github.com/blader/humanizer) and
   [pbakaus/impeccable](https://github.com/pbakaus/impeccable).
 
@@ -35,6 +35,7 @@ Issues are the unit of work: every change goes through the issue tracker.
 | --- | --- |
 | Once per repo | `/setup-matt-pocock-skills` (issue tracker and labels) |
 | A bug report or request arrives | `/triage` turns it into a ready issue |
+| I need the right terminology | `/reframe` teaches the terms and rewrites my description |
 | The idea is vague | `/sharpen` rewrites the prompt, then `/grill-me` until the plan holds |
 | The plan holds | `/to-tickets` splits it into vertical slices |
 | Too big for one session | `/wayfinder` keeps a map of decisions as issues |

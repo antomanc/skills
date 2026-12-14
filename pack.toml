@@ -47,4 +47,4 @@ skills = ["impeccable"]
 # outside Cursor.
 [[sources]]
 source = "cursor/plugins"
-skills = ["correct", "sharpen"]
+skills = ["correct", "reframe", "sharpen"]
